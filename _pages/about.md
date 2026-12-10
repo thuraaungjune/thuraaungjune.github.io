@@ -7,13 +7,13 @@ I am an undergraduate student in Software Engineering (Artificial Intelligence -
 
 I work on language technology for low-resource languages, especially Burmese and other Southeast Asian languages. I build Burmese NLP resources at [NECTEC](https://www.nectec.or.th/), collaborate with [AISG](https://aisingapore.org/) and [VISTEC](https://www.vistec.ac.th/) on Southeast Asian LLMs, and previously worked on Thai speech systems at Looloo Technology. Most recently, I was a summer 2026 research intern at [WING@NUS Lab](https://wing.comp.nus.edu.sg/), National University of Singapore, where I worked on active learning approaches for historical Jawi OCR using Vision Language Models .
 
-Across these projects, I build and evaluate models in data-scarce settings, with a focus on generalization and robustness. Going forward, I want to build rigorous evaluation for multimodal AI in the Global South: benchmarks and methods that reveal how well models understand and represent Southeast Asian languages and cultures across text, speech, images, and video, and that guide how to make them better, so that people and AI systems can improve together.
+I'm fortunate to be advised by [Dr. Ye Kyaw Thu](https://sites.google.com/site/yekyawthunlp/) at NECTEC, [Dr. Peerat Limkonchotiwat](https://mrpeerat.github.io/) at AISG, with whom I continue to collaborate, and Assoc. Prof. Dr. Min-Yen Kan and Tongyao Zhu during my summer visit to WING@NUS. I was also supervised by [Asst. Prof. Dr. Titipat Achakulvisut](https://biodatlab.github.io/people/titipat) and Dr. Zaw Htet Aung (Mahidol University) during my work at Looloo Technology. 
 
-I'm fortunate to be advised by [Dr. Ye Kyaw Thu](https://sites.google.com/site/yekyawthunlp/) at NECTEC, [Dr. Peerat Limkonchotiwat](https://mrpeerat.github.io/) at AISG, with whom I continue to collaborate, and Assoc. Prof. Dr. Min-Yen Kan and Tongyao Zhu during my summer visit to WING@NUS. I was also supervised by [Asst. Prof. Dr. Titipat Achakulvisut](https://biodatlab.github.io/people/titipat) and Dr. Zaw Htet Aung (Mahidol University) during my work at Looloo Technology. At KMITL, I am supervised by Asst. Prof. Dr. Natthapong Jungteerapanich for FYP Research Track focusing on Trustworthy AI for Software Engineering.
+At KMITL, I am supervised by Dr. Natthapong Jungteerapanich for FYP Research Track focusing on Trustworthy AI for Software Engineering.
 
 My full CV can be found [here](/cv/). I am also open to research collaborations across the areas my research spans.
 
-> **I am actively seeking MS-PhD or PhD opportunities for Fall 2027 admission, focused on multimodal evaluation and culturally aligned AI for the Global South.**
+> **I am actively seeking MS-PhD or PhD opportunities for Fall 2027 admission, focused on human-centered NLP, evaluation, and multimodal AI for the Global South.**
 
 ## Research Interest
 
