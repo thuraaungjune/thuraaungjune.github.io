@@ -17,9 +17,9 @@ You can find my full [CV here](/cv/). I am also open to research collaborations 
 
 ## Research Interest
 
-- **Natural Language and Speech Processing**: low-resource languages, especially Burmese and Southeast Asian languages; benchmarks, corpora, and speech recognition.
-- **Multimodal Large Language Models**: models that connect language with speech, images, and video.
-- **Cultural Alignment**: multimodal cultural retrieval and cultural faithfulness in image and video generation, with a focus on the Global South.
+- **Multimodal Evaluation**: benchmarks and evaluation methods for multimodal LLMs across text, speech, images, and video, with a focus on how well they hold up for Southeast Asian languages and cultures.
+- **Multilingual and Low-Resource NLP**: Burmese and Southeast Asian languages; benchmarks, corpora, embeddings, and speech recognition.
+- **Cultural Alignment**: measuring and improving cultural grounding in multimodal models, from cultural retrieval to faithful image and video generation.
 - **Trustworthy AI**: verifiable code synthesis with LLMs (FYP Research).
 
 ## News
