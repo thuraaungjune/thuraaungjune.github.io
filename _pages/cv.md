@@ -53,6 +53,10 @@ redirect_from:
   * Building a multi-domain, multi-task Burmese OCR benchmark, led by Dr. Aye Hninn Khine (KMUTT).
   * Coordinate the literature review and academic writing, and help student members learn research methodology.
 
+## Academic Service
+
+* Program Committee, LoResLM 2027 (Workshop on Language Models for Low-Resource Languages), co-located with EACL 2027.
+
 ## Achievements
 
 * KMITL Abroad Study Scholarship: Awarded by KMITL SIIE for intern visit to NUS.

@@ -17,9 +17,9 @@ My full CV can be found [here](/cv/). I am also open to research collaborations 
 
 ## Research Interest
 
-- **Multimodal Evaluation**: human-centered benchmarks and evaluation methods for multimodal LLMs across text, speech, images, and video, grounded in the judgments of the Southeast Asian communities these models serve.
-- **Multilingual and Low-Resource NLP**: Burmese and Southeast Asian languages; benchmarks, corpora, embeddings, and speech recognition.
-- **Cultural Alignment**: measuring and improving cultural grounding in multimodal models, from cultural retrieval to faithful image and video generation.
+- **Human-Centered NLP**: language technology shaped by the people who use it, including community-grounded data and annotation, cultural alignment, and human judgment in the loop for Southeast Asian languages.
+- **Evaluation of LLMs and Multimodal Models**: benchmarks and evaluation methods across text, speech, images, and video that test model behavior against human judgments and cultural expectations.
+- **Multilingual and Low-Resource NLP**: Burmese and Southeast Asian languages; corpora, embeddings, and speech recognition.
 - **Trustworthy AI**: verifiable code synthesis with LLMs (FYP Research).
 
 ## News
@@ -36,6 +36,10 @@ My full CV can be found [here](/cv/). I am also open to research collaborations 
 - **Full Scholarship**: Child's Dream Foundation Scholarship covering tuition and living expenses.
 
 See my [CV](/cv/) for the full list of achievements, experience, and publications.
+
+## Service
+
+- **Program Committee**: LoResLM 2027 (Workshop on Language Models for Low-Resource Languages), co-located with EACL 2027.
 
 ## Contact
 
